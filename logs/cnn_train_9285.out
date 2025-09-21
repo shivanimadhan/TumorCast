@@ -1,0 +1,13 @@
+Epoch 1/10 - Loss: 0.8681
+Epoch 2/10 - Loss: 0.4116
+Epoch 3/10 - Loss: 0.2770
+Epoch 4/10 - Loss: 0.2580
+Epoch 5/10 - Loss: 0.2481
+Epoch 6/10 - Loss: 0.2493
+Epoch 7/10 - Loss: 0.2458
+Epoch 8/10 - Loss: 0.2420
+Epoch 9/10 - Loss: 0.2368
+Epoch 10/10 - Loss: 0.2370
+Model saved as cnn_model.pt
+
+Validation Loss: 0.2872
